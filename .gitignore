@@ -1,0 +1,30 @@
+# Local tool and AI coordination state
+.atl/
+.pi/
+.gentle-shell/
+.agents/
+.claude/
+.codex/
+.engram/
+odd/
+AGENTS.md
+CLAUDE.md
+PROMPT-MAESTRO-TRASPASO.md
+
+# Local environment files; keep the example template shareable
+.env
+.env.*
+!.env.example
+
+# Narrow credential and database-dump artifacts
+/credentials/
+/secrets/
+/id_rsa
+/id_ed25519
+*.sql.dump
+*.dump
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+desktop.ini

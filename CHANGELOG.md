@@ -6,20 +6,30 @@
 
 ## Español
 
-### Estado de planificación — sin publicar
+### Hito documental — sin lanzamiento
 
-Esta entrada registra únicamente el estado de planificación del portfolio. No anuncia un lanzamiento, trabajo de producto completado ni el cierre de F1. No hay funciones del producto disponibles y estos archivos no se han publicado.
+- Se actualizó el nombre a **Pato Pet** y se documentó el roadmap incremental A–G. Las entregas siguen planificadas.
+- Se registró Canvas 2D nativo como renderer inicial por adecuación técnica al producto, con Browser Source de OBS como integración prevista.
+- Todavía no existe una versión pública disponible.
 
-- El concepto público del producto, los objetivos del MVP y las ideas futuras se documentan como planes.
-- [Leer el resumen del proyecto](README.md#es) · [Leer la hoja de ruta](ROADMAP.md#es)
+### Historial
+
+- El portfolio inicial describió el concepto y los objetivos de producto como planes.
+
+[Resumen del proyecto](README.md#es) · [Hoja de ruta](ROADMAP.md#es)
 
 <a id="en"></a>
 
 ## English
 
-### Planning status — not published
+### Documentation milestone — no release
 
-This entry records the portfolio's planning status only. It does not announce a release, completed product work, or the closure of F1. No product features are available, and these files have not been published.
+- The name was updated to **Pato Pet** and the incremental A–G roadmap was documented. The deliveries remain planned.
+- Native Canvas 2D was recorded as the initial renderer for its technical fit with the product, with OBS Browser Source as the planned integration.
+- No public version is available yet.
 
-- The public product concept, MVP goals, and future ideas are documented as plans.
-- [Read the project overview](README.md#en) · [Read the roadmap](ROADMAP.md#en)
+### History
+
+- The initial portfolio documented the product concept and goals as plans.
+
+[Project overview](README.md#en) · [Roadmap](ROADMAP.md#en)
